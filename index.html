@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="index.js"></script>
+</head>
+<body class="work">
+  <div class="container">
+    <div class="mode" id="mode">Работа</div>
+    <div class="time" id="time">25:00</div>
+
+    <div class="settings">
+        <label>Работа (мин): 
+            <input type="text" id="workInput" value="25">
+        </label>
+
+        <label>Отдых (мин): 
+            <input type="text" id="restInput" value="5">
+        </label>
+    </div>
+
+    <button id="startPause">Старт</button>
+    <button id="reset">Сброс</button>
+
+    <div class="stats">
+      <p>Помидоров: <span id="count">0</span></p>
+      <p>Общее время: <span id="total">0</span> мин</p>
+    </div>
+
+    <ul id="history"></ul>
+  </div>
+
+
+</body>
+</html>
